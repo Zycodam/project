@@ -1,0 +1,169 @@
+{
+  "raw_rows": 119390,
+  "clean_rows": 117393,
+  "rows_removed_cleaning": 1997,
+  "missing_values_raw": {
+    "children": 4,
+    "country": 488,
+    "agent": 16340,
+    "company": 112593
+  },
+  "anomalies_raw": {
+    "total_guests_zero": 180,
+    "total_nights_zero": 715,
+    "adr_negative": 1,
+    "adr_zero": 1959,
+    "adr_extreme_gt_1000": 1,
+    "meal_undefined": 1169,
+    "market_segment_undefined": 2,
+    "distribution_channel_undefined": 5,
+    "exact_duplicate_rows": 31994
+  },
+  "overall_metrics_clean": {
+    "cancellation_rate_pct": 37.49,
+    "avg_adr_all_eur": 103.5,
+    "avg_adr_realized_eur": 102.38,
+    "avg_alos_realized_nights": 3.43,
+    "avg_lead_time_days": 105.1,
+    "total_estimated_revenue_eur": 42707642.15,
+    "total_realized_revenue_eur": 25986412.53,
+    "total_revenue_loss_eur": 16721229.62,
+    "revenue_loss_rate_pct": 39.15
+  },
+  "by_hotel": {
+    "City Hotel": {
+      "bookings": 78087,
+      "cancel_rate_pct": 42.22,
+      "avg_adr": 106.89,
+      "realized_revenue": 14385342.0,
+      "revenue_loss": 10879052.28
+    },
+    "Resort Hotel": {
+      "bookings": 39306,
+      "cancel_rate_pct": 28.08,
+      "avg_adr": 96.77,
+      "realized_revenue": 11601070.53,
+      "revenue_loss": 5842177.34
+    }
+  },
+  "by_season": {
+    "Off-Peak Season": {
+      "bookings": 36548,
+      "cancel_rate_pct": 33.03,
+      "avg_adr": 77.87,
+      "realized_revenue": 5695575.65,
+      "revenue_loss": 3426958.3
+    },
+    "Peak Season": {
+      "bookings": 37007,
+      "cancel_rate_pct": 39.1,
+      "avg_adr": 130.38,
+      "realized_revenue": 11597010.22,
+      "revenue_loss": 7430363.8
+    },
+    "Shoulder Season": {
+      "bookings": 43838,
+      "cancel_rate_pct": 39.84,
+      "avg_adr": 102.18,
+      "realized_revenue": 8693826.66,
+      "revenue_loss": 5863907.52
+    }
+  },
+  "by_deposit_type": {
+    "No Deposit": {
+      "bookings": 102645,
+      "cancel_rate_pct": 28.72,
+      "avg_adr": 105.52,
+      "realized_revenue": 25940315.45,
+      "revenue_loss": 13102294.42
+    },
+    "Non Refund": {
+      "bookings": 14586,
+      "cancel_rate_pct": 99.36,
+      "avg_adr": 89.6,
+      "realized_revenue": 17109.87,
+      "revenue_loss": 3598937.03
+    },
+    "Refundable": {
+      "bookings": 162,
+      "cancel_rate_pct": 22.22,
+      "avg_adr": 76.21,
+      "realized_revenue": 28987.21,
+      "revenue_loss": 19998.17
+    }
+  },
+  "by_market_segment": {
+    "Aviation": {
+      "bookings": 231,
+      "cancel_rate_pct": 22.08,
+      "avg_adr": 102.74,
+      "realized_revenue": 70868.36,
+      "revenue_loss": 16578.0
+    },
+    "Complementary": {
+      "bookings": 63,
+      "cancel_rate_pct": 7.94,
+      "avg_adr": 34.04,
+      "realized_revenue": 4812.53,
+      "revenue_loss": 269.99
+    },
+    "Corporate": {
+      "bookings": 5211,
+      "cancel_rate_pct": 18.94,
+      "avg_adr": 70.48,
+      "realized_revenue": 577892.19,
+      "revenue_loss": 196383.07
+    },
+    "Direct": {
+      "bookings": 12359,
+      "cancel_rate_pct": 15.39,
+      "avg_adr": 117.71,
+      "realized_revenue": 4097278.9,
+      "revenue_loss": 993385.82
+    },
+    "Groups": {
+      "bookings": 19557,
+      "cancel_rate_pct": 61.73,
+      "avg_adr": 80.51,
+      "realized_revenue": 1869129.52,
+      "revenue_loss": 2800543.98
+    },
+    "Offline TA/TO": {
+      "bookings": 23884,
+      "cancel_rate_pct": 34.63,
+      "avg_adr": 88.34,
+      "realized_revenue": 5659291.94,
+      "revenue_loss": 2486958.15
+    },
+    "Online TA": {
+      "bookings": 56088,
+      "cancel_rate_pct": 36.94,
+      "avg_adr": 117.99,
+      "realized_revenue": 13707139.09,
+      "revenue_loss": 10227110.61
+    }
+  },
+  "by_market_type": {
+    "Domestic (Portugal)": {
+      "bookings": 47021,
+      "cancel_rate_pct": 58.12,
+      "avg_adr": 94.98,
+      "realized_revenue": 5539868.22,
+      "revenue_loss": 8579994.55
+    },
+    "International": {
+      "bookings": 69905,
+      "cancel_rate_pct": 23.78,
+      "avg_adr": 109.5,
+      "realized_revenue": 20359248.72,
+      "revenue_loss": 8125843.11
+    },
+    "Unknown": {
+      "bookings": 467,
+      "cancel_rate_pct": 12.21,
+      "avg_adr": 63.21,
+      "realized_revenue": 87295.59,
+      "revenue_loss": 15391.96
+    }
+  }
+}

@@ -1,0 +1,179 @@
+country_code,country_name,region,market_type,bookings,cancel_rate_pct,avg_adr,realized_revenue,revenue_loss
+PRT,Portugal,Europe,Domestic (Portugal),47021,58.12,94.98,5539868.22,8579994.55
+GBR,United Kingdom,Europe,International,12052,20.34,96.62,4110896.61,1172172.19
+FRA,France,Europe,International,10359,18.65,110.2,3098418.27,927816.76
+ESP,Spain,Europe,International,8488,25.64,118.09,2246305.29,1057328.77
+DEU,Germany,Europe,International,7246,16.81,104.99,2068219.65,556243.1
+ITA,Italy,Europe,International,3749,35.53,114.46,866439.42,550431.9
+IRL,Ireland,Europe,International,3369,24.7,98.37,1240002.35,412097.62
+BEL,Belgium,Europe,International,2334,20.22,114.24,759145.06,220006.8
+BRA,Brazil,South America,International,2210,37.51,111.66,474782.78,386224.74
+NLD,Netherlands,Europe,International,2099,18.44,108.34,631636.11,168373.8
+USA,United States,North America,International,2085,23.98,123.7,490513.16,218041.14
+CHE,Switzerland,Europe,International,1721,24.87,122.35,547591.16,245661.13
+CN,China,Asia,International,1275,19.92,109.03,385436.5,124580.23
+AUT,Austria,Europe,International,1256,18.23,106.83,372529.74,104778.52
+SWE,Sweden,Europe,International,1016,22.34,113.58,334983.15,110521.79
+CHN,China,Asia,International,997,46.34,110.76,123074.47,169047.97
+POL,Poland,Europe,International,909,23.43,108.28,281045.28,116738.73
+ISR,Israel,Middle East,International,666,25.38,111.19,128746.86,64486.41
+RUS,Russia,Europe,International,623,38.36,120.27,166591.27,141444.91
+NOR,Norway,Europe,International,606,29.87,121.83,204134.41,113222.88
+ROU,Romania,Europe,International,500,26.8,115.03,190050.03,84246.67
+UNK,Unknown,Unknown,Unknown,467,12.21,63.21,87295.59,15391.96
+FIN,Finland,Europe,International,444,15.32,104.74,150160.14,32588.0
+DNK,Denmark,Europe,International,434,25.12,117.85,148244.36,58858.19
+AUS,Australia,Oceania,International,426,25.12,116.78,105114.14,38159.41
+AGO,Angola,Africa,International,355,57.75,119.43,69424.92,273117.17
+LUX,Luxembourg,Europe,International,285,38.25,132.73,82984.28,60226.02
+MAR,Morocco,Africa,International,256,42.58,135.97,66025.16,77434.26
+TUR,Turkey,Europe,International,248,41.13,112.12,39907.1,47089.54
+HUN,Hungary,Europe,International,228,33.77,114.17,65272.76,34940.74
+ARG,Argentina,South America,International,213,24.88,118.31,54464.85,24340.24
+JPN,Japan,Asia,International,197,14.21,121.24,63326.13,8453.47
+CZE,Czech Republic,Europe,International,170,21.76,111.99,48561.62,16715.96
+IND,India,Asia,International,151,23.18,114.36,34615.13,19429.69
+KOR,South Korea,Asia,International,133,41.35,113.22,19847.8,16916.34
+GRC,Greece,Europe,International,128,27.34,109.96,40597.64,16196.47
+DZA,Algeria,Africa,International,103,20.39,112.54,30479.53,15219.63
+HRV,Croatia,Europe,International,100,25.0,111.02,29277.44,14155.57
+SRB,Serbia,Europe,International,100,3.0,100.42,27341.14,1426.47
+MEX,Mexico,North America,International,84,11.9,117.3,21368.6,3784.29
+EST,Estonia,Europe,International,83,21.69,114.07,31244.22,11870.64
+IRN,Iran,Middle East,International,82,28.05,128.5,25271.94,19309.19
+LTU,Lithuania,Europe,International,81,8.64,100.27,36766.48,3606.1
+ZAF,South Africa,Africa,International,80,38.75,111.15,15098.62,9903.39
+BGR,Bulgaria,Europe,International,75,16.0,111.89,23260.26,5944.91
+NZL,New Zealand,Oceania,International,74,8.11,108.68,19344.1,1809.72
+COL,Colombia,South America,International,71,32.39,121.2,14067.26,8041.74
+UKR,Ukraine,Europe,International,67,29.85,94.63,12229.85,12465.73
+MOZ,Mozambique,Africa,International,66,28.79,113.89,17879.49,13137.61
+CHL,Chile,South America,International,65,24.62,118.89,16721.46,7054.44
+SVK,Slovakia,Europe,International,65,36.92,107.37,15518.47,10405.06
+THA,Thailand,Asia,International,59,30.51,117.54,7086.32,9214.48
+ISL,Iceland,Europe,International,56,7.14,113.56,25061.49,2119.4
+LVA,Latvia,Europe,International,55,16.36,96.0,16861.28,5601.29
+SVN,Slovenia,Europe,International,55,27.27,120.66,15036.76,6330.94
+TWN,Taiwan,Asia,International,51,27.45,126.38,12853.35,4965.95
+ARE,United Arab Emirates,Middle East,International,50,86.0,138.28,3013.99,28128.48
+CYP,Cyprus,Europe,International,50,22.0,100.6,12481.6,3675.15
+SAU,Saudi Arabia,Middle East,International,48,68.75,124.89,5543.55,27346.77
+PHL,Philippines,Asia,International,40,62.5,154.36,5846.29,10574.6
+SGP,Singapore,Asia,International,38,42.11,96.2,6089.08,3296.01
+TUN,Tunisia,Africa,International,38,50.0,109.21,6190.01,10681.13
+IDN,Indonesia,Asia,International,35,68.57,116.63,4604.2,8426.3
+NGA,Nigeria,Africa,International,34,61.76,115.13,4900.5,13147.17
+URY,Uruguay,South America,International,32,28.12,130.91,8837.13,4562.71
+EGY,Egypt,Africa,International,32,34.38,117.66,8072.98,7131.16
+LBN,Lebanon,Middle East,International,31,29.03,132.29,6761.23,4333.56
+HKG,Hong Kong,Asia,International,29,89.66,128.13,322.0,8227.5
+PER,Peru,South America,International,29,20.69,121.78,6937.61,2425.46
+MYS,Malaysia,Asia,International,28,10.71,83.5,6144.66,718.0
+ECU,Ecuador,South America,International,27,29.63,129.05,6187.39,4902.0
+VEN,Venezuela,South America,International,26,46.15,106.71,3949.48,5395.4
+BLR,Belarus,Europe,International,25,32.0,107.45,6176.33,6038.57
+CPV,Cape Verde,Africa,International,24,50.0,91.7,3252.5,11761.48
+GEO,Georgia,Europe,International,22,68.18,169.02,6911.38,12871.22
+JOR,Jordan,Middle East,International,21,14.29,98.78,5076.26,892.8
+CRI,Costa Rica,North America,International,19,5.26,102.21,4143.82,380.7
+KAZ,Kazakhstan,Asia,International,19,26.32,143.49,5492.5,4214.4
+OMN,Oman,Middle East,International,18,22.22,99.23,6084.32,1377.0
+MLT,Malta,Europe,International,18,27.78,102.79,3539.2,2463.14
+GIB,Gibraltar,Europe,International,18,61.11,150.4,2574.5,6302.22
+AZE,Azerbaijan,Asia,International,17,52.94,114.36,4735.53,4603.78
+KWT,Kuwait,Middle East,International,16,37.5,131.33,3893.82,3233.0
+MAC,Macau,Asia,International,16,93.75,101.17,120.0,5089.52
+DOM,Dominican Republic,North America,International,14,57.14,127.82,2556.01,5491.7
+IRQ,Iraq,Middle East,International,14,0.0,106.96,4857.0,0.0
+QAT,Qatar,Middle East,International,14,78.57,154.93,688.0,8039.91
+PAK,Pakistan,Asia,International,14,64.29,129.83,1654.43,5859.38
+BIH,Bosnia and Herzegovina,Europe,International,13,23.08,110.77,3436.45,1308.0
+PRI,Puerto Rico,North America,International,12,16.67,84.2,1234.92,888.0
+BGD,Bangladesh,Asia,International,12,75.0,149.8,2351.03,5077.94
+MDV,Maldives,Asia,International,12,75.0,124.12,567.0,6178.1
+ALB,Albania,Europe,International,12,16.67,84.35,2577.03,892.0
+SEN,Senegal,Africa,International,11,72.73,126.06,538.0,11552.76
+MKD,North Macedonia,Europe,International,10,20.0,83.95,2445.0,822.8
+TJK,Tajikistan,Asia,International,9,88.89,137.23,321.3,3384.0
+GNB,Guinea-Bissau,Africa,International,9,11.11,83.16,4652.89,523.6
+PAN,Panama,North America,International,9,0.0,110.16,4042.7,0.0
+BOL,Bolivia,South America,International,9,0.0,127.78,3450.0,0.0
+CMR,Cameroon,Africa,International,9,0.0,98.14,3864.98,0.0
+JEY,Jersey,Europe,International,8,100.0,139.25,0.0,2575.37
+CUB,Cuba,North America,International,8,0.0,99.37,1811.88,0.0
+ARM,Armenia,Asia,International,8,25.0,99.99,1506.0,497.1
+LBY,Libya,Africa,International,8,0.0,92.75,1537.0,0.0
+VNM,Vietnam,Asia,International,8,25.0,123.27,2043.3,705.1
+AND,Andorra,Europe,International,7,71.43,202.65,2832.0,4159.99
+LKA,Sri Lanka,Asia,International,7,0.0,87.76,3182.9,0.0
+MUS,Mauritius,Africa,International,7,14.29,96.22,1569.11,855.0
+KEN,Kenya,Africa,International,6,33.33,134.2,1702.5,1381.44
+CIV,Ivory Coast,Africa,International,6,33.33,119.92,1752.0,1426.0
+JAM,Jamaica,North America,International,6,0.0,105.79,2680.17,0.0
+BHR,Bahrain,Middle East,International,5,80.0,145.33,403.75,1683.8
+SUR,Suriname,South America,International,5,0.0,93.0,1979.0,0.0
+CAF,Central African Republic,Africa,International,5,0.0,79.66,1046.98,0.0
+MNE,Montenegro,Europe,International,5,40.0,110.3,755.0,2079.0
+FRO,Faroe Islands,Europe,International,5,80.0,155.2,810.0,8029.0
+GAB,Gabon,Africa,International,4,50.0,143.38,456.0,942.0
+MCO,Monaco,Europe,International,4,25.0,85.74,537.12,414.8
+GTM,Guatemala,North America,International,4,0.0,75.0,486.0,0.0
+ZWE,Zimbabwe,Africa,International,4,50.0,85.31,249.69,619.2
+TZA,Tanzania,Africa,International,4,75.0,113.62,252.0,1234.0
+GHA,Ghana,Africa,International,4,50.0,126.45,515.0,2317.2
+PRY,Paraguay,South America,International,4,0.0,112.6,671.8,0.0
+UZB,Uzbekistan,Asia,International,4,50.0,96.99,198.5,969.89
+BRB,Barbados,North America,International,4,0.0,95.0,760.0,0.0
+TMP,Timor-Leste,Asia,International,3,33.33,139.07,771.0,387.6
+ETH,Ethiopia,Africa,International,3,33.33,101.26,997.28,401.2
+BEN,Benin,Africa,International,3,100.0,123.2,0.0,864.0
+SYR,Syria,Middle East,International,3,0.0,98.33,864.0,0.0
+GGY,Guernsey,Europe,International,3,100.0,100.27,0.0,772.4
+LIE,Liechtenstein,Europe,International,3,33.33,102.27,533.4,394.4
+ZMB,Zambia,Africa,International,2,50.0,101.88,580.02,214.2
+SYC,Seychelles,Africa,International,2,50.0,132.12,89.25,525.0
+TGO,Togo,Africa,International,2,0.0,105.75,1784.5,0.0
+MYT,Mayotte,Africa,International,2,100.0,177.75,0.0,1480.5
+UGA,Uganda,Africa,International,2,0.0,84.5,255.0,0.0
+SLV,El Salvador,North America,International,2,0.0,148.85,457.7,0.0
+STP,Sao Tome and Principe,Africa,International,2,0.0,117.0,344.0,0.0
+IMN,Isle of Man,Europe,International,2,100.0,117.45,0.0,963.9
+KNA,Saint Kitts and Nevis,North America,International,2,0.0,92.2,368.8,0.0
+ATA,Antarctica,Other,International,2,0.0,134.25,537.0,0.0
+ABW,Aruba,North America,International,2,0.0,128.34,927.72,0.0
+COM,Comoros,Africa,International,2,0.0,165.31,330.61,0.0
+MWI,Malawi,Africa,International,2,0.0,83.0,252.0,0.0
+KHM,Cambodia,Asia,International,2,100.0,99.0,0.0,792.0
+GLP,Guadeloupe,North America,International,2,100.0,140.0,0.0,840.0
+LAO,Laos,Asia,International,2,0.0,181.67,909.99,0.0
+RWA,Rwanda,Africa,International,2,0.0,83.27,964.74,0.0
+DJI,Djibouti,Africa,International,1,0.0,273.0,273.0,0.0
+DMA,Dominica,North America,International,1,0.0,105.3,421.2,0.0
+BHS,Bahamas,North America,International,1,0.0,50.85,355.95,0.0
+ATF,French Southern Territories,Other,International,1,0.0,126.0,252.0,0.0
+BDI,Burundi,Africa,International,1,0.0,46.0,92.0,0.0
+BFA,Burkina Faso,Africa,International,1,0.0,80.3,80.3,0.0
+ASM,American Samoa,Oceania,International,1,0.0,72.07,72.07,0.0
+AIA,Anguilla,North America,International,1,0.0,265.0,1060.0,0.0
+CYM,Cayman Islands,North America,International,1,0.0,40.5,162.0,0.0
+BWA,Botswana,Africa,International,1,0.0,118.5,355.5,0.0
+KIR,Kiribati,Oceania,International,1,0.0,108.0,432.0,0.0
+FJI,Fiji,Oceania,International,1,100.0,135.33,0.0,405.99
+HND,Honduras,North America,International,1,100.0,79.0,0.0,79.0
+GUY,Guyana,South America,International,1,0.0,120.0,360.0,0.0
+MMR,Myanmar,Asia,International,1,0.0,145.0,290.0,0.0
+MLI,Mali,Africa,International,1,0.0,89.0,89.0,0.0
+MDG,Madagascar,Africa,International,1,0.0,44.0,44.0,0.0
+LCA,Saint Lucia,North America,International,1,0.0,80.75,403.75,0.0
+NCL,New Caledonia,Oceania,International,1,0.0,175.5,702.0,0.0
+NAM,Namibia,Africa,International,1,0.0,121.61,486.44,0.0
+NPL,Nepal,Asia,International,1,0.0,85.0,255.0,0.0
+NIC,Nicaragua,North America,International,1,100.0,139.0,0.0,417.0
+SDN,Sudan,Africa,International,1,0.0,99.0,297.0,0.0
+PYF,French Polynesia,Oceania,International,1,0.0,144.0,432.0,0.0
+PLW,Palau,Oceania,International,1,0.0,136.29,954.03,0.0
+MRT,Mauritania,Africa,International,1,0.0,97.65,585.9,0.0
+SMR,San Marino,Europe,International,1,0.0,88.2,264.6,0.0
+SLE,Sierra Leone,Africa,International,1,0.0,121.43,850.01,0.0
+UMI,US Minor Outlying Islands,Oceania,International,1,100.0,200.0,0.0,600.0
+VGB,British Virgin Islands,North America,International,1,100.0,100.5,0.0,301.5

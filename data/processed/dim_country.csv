@@ -1,0 +1,179 @@
+country_key,country_code,country_name,region,market_type
+1,ABW,Aruba,North America,International
+2,AGO,Angola,Africa,International
+3,AIA,Anguilla,North America,International
+4,ALB,Albania,Europe,International
+5,AND,Andorra,Europe,International
+6,ARE,United Arab Emirates,Middle East,International
+7,ARG,Argentina,South America,International
+8,ARM,Armenia,Asia,International
+9,ASM,American Samoa,Oceania,International
+10,ATA,Antarctica,Other,International
+11,ATF,French Southern Territories,Other,International
+12,AUS,Australia,Oceania,International
+13,AUT,Austria,Europe,International
+14,AZE,Azerbaijan,Asia,International
+15,BDI,Burundi,Africa,International
+16,BEL,Belgium,Europe,International
+17,BEN,Benin,Africa,International
+18,BFA,Burkina Faso,Africa,International
+19,BGD,Bangladesh,Asia,International
+20,BGR,Bulgaria,Europe,International
+21,BHR,Bahrain,Middle East,International
+22,BHS,Bahamas,North America,International
+23,BIH,Bosnia and Herzegovina,Europe,International
+24,BLR,Belarus,Europe,International
+25,BOL,Bolivia,South America,International
+26,BRA,Brazil,South America,International
+27,BRB,Barbados,North America,International
+28,BWA,Botswana,Africa,International
+29,CAF,Central African Republic,Africa,International
+30,CHE,Switzerland,Europe,International
+31,CHL,Chile,South America,International
+32,CHN,China,Asia,International
+33,CIV,Ivory Coast,Africa,International
+34,CMR,Cameroon,Africa,International
+35,CN,China,Asia,International
+36,COL,Colombia,South America,International
+37,COM,Comoros,Africa,International
+38,CPV,Cape Verde,Africa,International
+39,CRI,Costa Rica,North America,International
+40,CUB,Cuba,North America,International
+41,CYM,Cayman Islands,North America,International
+42,CYP,Cyprus,Europe,International
+43,CZE,Czech Republic,Europe,International
+44,DEU,Germany,Europe,International
+45,DJI,Djibouti,Africa,International
+46,DMA,Dominica,North America,International
+47,DNK,Denmark,Europe,International
+48,DOM,Dominican Republic,North America,International
+49,DZA,Algeria,Africa,International
+50,ECU,Ecuador,South America,International
+51,EGY,Egypt,Africa,International
+52,ESP,Spain,Europe,International
+53,EST,Estonia,Europe,International
+54,ETH,Ethiopia,Africa,International
+55,FIN,Finland,Europe,International
+56,FJI,Fiji,Oceania,International
+57,FRA,France,Europe,International
+58,FRO,Faroe Islands,Europe,International
+59,GAB,Gabon,Africa,International
+60,GBR,United Kingdom,Europe,International
+61,GEO,Georgia,Europe,International
+62,GGY,Guernsey,Europe,International
+63,GHA,Ghana,Africa,International
+64,GIB,Gibraltar,Europe,International
+65,GLP,Guadeloupe,North America,International
+66,GNB,Guinea-Bissau,Africa,International
+67,GRC,Greece,Europe,International
+68,GTM,Guatemala,North America,International
+69,GUY,Guyana,South America,International
+70,HKG,Hong Kong,Asia,International
+71,HND,Honduras,North America,International
+72,HRV,Croatia,Europe,International
+73,HUN,Hungary,Europe,International
+74,IDN,Indonesia,Asia,International
+75,IMN,Isle of Man,Europe,International
+76,IND,India,Asia,International
+77,IRL,Ireland,Europe,International
+78,IRN,Iran,Middle East,International
+79,IRQ,Iraq,Middle East,International
+80,ISL,Iceland,Europe,International
+81,ISR,Israel,Middle East,International
+82,ITA,Italy,Europe,International
+83,JAM,Jamaica,North America,International
+84,JEY,Jersey,Europe,International
+85,JOR,Jordan,Middle East,International
+86,JPN,Japan,Asia,International
+87,KAZ,Kazakhstan,Asia,International
+88,KEN,Kenya,Africa,International
+89,KHM,Cambodia,Asia,International
+90,KIR,Kiribati,Oceania,International
+91,KNA,Saint Kitts and Nevis,North America,International
+92,KOR,South Korea,Asia,International
+93,KWT,Kuwait,Middle East,International
+94,LAO,Laos,Asia,International
+95,LBN,Lebanon,Middle East,International
+96,LBY,Libya,Africa,International
+97,LCA,Saint Lucia,North America,International
+98,LIE,Liechtenstein,Europe,International
+99,LKA,Sri Lanka,Asia,International
+100,LTU,Lithuania,Europe,International
+101,LUX,Luxembourg,Europe,International
+102,LVA,Latvia,Europe,International
+103,MAC,Macau,Asia,International
+104,MAR,Morocco,Africa,International
+105,MCO,Monaco,Europe,International
+106,MDG,Madagascar,Africa,International
+107,MDV,Maldives,Asia,International
+108,MEX,Mexico,North America,International
+109,MKD,North Macedonia,Europe,International
+110,MLI,Mali,Africa,International
+111,MLT,Malta,Europe,International
+112,MMR,Myanmar,Asia,International
+113,MNE,Montenegro,Europe,International
+114,MOZ,Mozambique,Africa,International
+115,MRT,Mauritania,Africa,International
+116,MUS,Mauritius,Africa,International
+117,MWI,Malawi,Africa,International
+118,MYS,Malaysia,Asia,International
+119,MYT,Mayotte,Africa,International
+120,NAM,Namibia,Africa,International
+121,NCL,New Caledonia,Oceania,International
+122,NGA,Nigeria,Africa,International
+123,NIC,Nicaragua,North America,International
+124,NLD,Netherlands,Europe,International
+125,NOR,Norway,Europe,International
+126,NPL,Nepal,Asia,International
+127,NZL,New Zealand,Oceania,International
+128,OMN,Oman,Middle East,International
+129,PAK,Pakistan,Asia,International
+130,PAN,Panama,North America,International
+131,PER,Peru,South America,International
+132,PHL,Philippines,Asia,International
+133,PLW,Palau,Oceania,International
+134,POL,Poland,Europe,International
+135,PRI,Puerto Rico,North America,International
+136,PRT,Portugal,Europe,Domestic (Portugal)
+137,PRY,Paraguay,South America,International
+138,PYF,French Polynesia,Oceania,International
+139,QAT,Qatar,Middle East,International
+140,ROU,Romania,Europe,International
+141,RUS,Russia,Europe,International
+142,RWA,Rwanda,Africa,International
+143,SAU,Saudi Arabia,Middle East,International
+144,SDN,Sudan,Africa,International
+145,SEN,Senegal,Africa,International
+146,SGP,Singapore,Asia,International
+147,SLE,Sierra Leone,Africa,International
+148,SLV,El Salvador,North America,International
+149,SMR,San Marino,Europe,International
+150,SRB,Serbia,Europe,International
+151,STP,Sao Tome and Principe,Africa,International
+152,SUR,Suriname,South America,International
+153,SVK,Slovakia,Europe,International
+154,SVN,Slovenia,Europe,International
+155,SWE,Sweden,Europe,International
+156,SYC,Seychelles,Africa,International
+157,SYR,Syria,Middle East,International
+158,TGO,Togo,Africa,International
+159,THA,Thailand,Asia,International
+160,TJK,Tajikistan,Asia,International
+161,TMP,Timor-Leste,Asia,International
+162,TUN,Tunisia,Africa,International
+163,TUR,Turkey,Europe,International
+164,TWN,Taiwan,Asia,International
+165,TZA,Tanzania,Africa,International
+166,UGA,Uganda,Africa,International
+167,UKR,Ukraine,Europe,International
+168,UMI,US Minor Outlying Islands,Oceania,International
+169,UNK,Unknown,Unknown,Unknown
+170,URY,Uruguay,South America,International
+171,USA,United States,North America,International
+172,UZB,Uzbekistan,Asia,International
+173,VEN,Venezuela,South America,International
+174,VGB,British Virgin Islands,North America,International
+175,VNM,Vietnam,Asia,International
+176,ZAF,South Africa,Africa,International
+177,ZMB,Zambia,Africa,International
+178,ZWE,Zimbabwe,Africa,International

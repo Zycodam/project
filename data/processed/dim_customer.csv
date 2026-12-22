@@ -1,0 +1,20 @@
+customer_key,customer_type,is_repeated_guest,deposit_type
+1,Contract,0,No Deposit
+2,Contract,0,Non Refund
+3,Contract,0,Refundable
+4,Contract,1,No Deposit
+5,Group,0,No Deposit
+6,Group,0,Refundable
+7,Group,1,No Deposit
+8,Group,1,Refundable
+9,Transient,0,No Deposit
+10,Transient,0,Non Refund
+11,Transient,0,Refundable
+12,Transient,1,No Deposit
+13,Transient,1,Non Refund
+14,Transient-Party,0,No Deposit
+15,Transient-Party,0,Non Refund
+16,Transient-Party,0,Refundable
+17,Transient-Party,1,No Deposit
+18,Transient-Party,1,Non Refund
+19,Transient-Party,1,Refundable

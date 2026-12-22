@@ -1,0 +1,6 @@
+no,kpi,actual,unit,target,status
+1,Average Daily Rate (ADR) Terealisasi,102.38,EUR,>= 100.00 EUR,TERCAPAI
+2,Tingkat Pembatalan Reservasi (Cancellation Rate),37.49,%,<= 25.00%,TIDAK TERCAPAI
+3,Persentase Pendapatan Hilang (Revenue Loss Rate),39.15,%,<= 20.00%,TIDAK TERCAPAI
+4,Rata-rata Lama Menginap (ALOS Check-Out),3.43,Malam,>= 3.00 Malam,TERCAPAI
+5,Proporsi Reservasi Berisiko Tinggi Batal (Data Mining),26.3,%,<= 25.00%,TIDAK TERCAPAI

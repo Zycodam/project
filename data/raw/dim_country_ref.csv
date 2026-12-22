@@ -1,0 +1,179 @@
+country_code,country_name,region,market_type
+ABW,Aruba,North America,International
+AGO,Angola,Africa,International
+AIA,Anguilla,North America,International
+ALB,Albania,Europe,International
+AND,Andorra,Europe,International
+ARE,United Arab Emirates,Middle East,International
+ARG,Argentina,South America,International
+ARM,Armenia,Asia,International
+ASM,American Samoa,Oceania,International
+ATA,Antarctica,Other,International
+ATF,French Southern Territories,Other,International
+AUS,Australia,Oceania,International
+AUT,Austria,Europe,International
+AZE,Azerbaijan,Asia,International
+BDI,Burundi,Africa,International
+BEL,Belgium,Europe,International
+BEN,Benin,Africa,International
+BFA,Burkina Faso,Africa,International
+BGD,Bangladesh,Asia,International
+BGR,Bulgaria,Europe,International
+BHR,Bahrain,Middle East,International
+BHS,Bahamas,North America,International
+BIH,Bosnia and Herzegovina,Europe,International
+BLR,Belarus,Europe,International
+BOL,Bolivia,South America,International
+BRA,Brazil,South America,International
+BRB,Barbados,North America,International
+BWA,Botswana,Africa,International
+CAF,Central African Republic,Africa,International
+CHE,Switzerland,Europe,International
+CHL,Chile,South America,International
+CHN,China,Asia,International
+CIV,Ivory Coast,Africa,International
+CMR,Cameroon,Africa,International
+CN,China,Asia,International
+COL,Colombia,South America,International
+COM,Comoros,Africa,International
+CPV,Cape Verde,Africa,International
+CRI,Costa Rica,North America,International
+CUB,Cuba,North America,International
+CYM,Cayman Islands,North America,International
+CYP,Cyprus,Europe,International
+CZE,Czech Republic,Europe,International
+DEU,Germany,Europe,International
+DJI,Djibouti,Africa,International
+DMA,Dominica,North America,International
+DNK,Denmark,Europe,International
+DOM,Dominican Republic,North America,International
+DZA,Algeria,Africa,International
+ECU,Ecuador,South America,International
+EGY,Egypt,Africa,International
+ESP,Spain,Europe,International
+EST,Estonia,Europe,International
+ETH,Ethiopia,Africa,International
+FIN,Finland,Europe,International
+FJI,Fiji,Oceania,International
+FRA,France,Europe,International
+FRO,Faroe Islands,Europe,International
+GAB,Gabon,Africa,International
+GBR,United Kingdom,Europe,International
+GEO,Georgia,Europe,International
+GGY,Guernsey,Europe,International
+GHA,Ghana,Africa,International
+GIB,Gibraltar,Europe,International
+GLP,Guadeloupe,North America,International
+GNB,Guinea-Bissau,Africa,International
+GRC,Greece,Europe,International
+GTM,Guatemala,North America,International
+GUY,Guyana,South America,International
+HKG,Hong Kong,Asia,International
+HND,Honduras,North America,International
+HRV,Croatia,Europe,International
+HUN,Hungary,Europe,International
+IDN,Indonesia,Asia,International
+IMN,Isle of Man,Europe,International
+IND,India,Asia,International
+IRL,Ireland,Europe,International
+IRN,Iran,Middle East,International
+IRQ,Iraq,Middle East,International
+ISL,Iceland,Europe,International
+ISR,Israel,Middle East,International
+ITA,Italy,Europe,International
+JAM,Jamaica,North America,International
+JEY,Jersey,Europe,International
+JOR,Jordan,Middle East,International
+JPN,Japan,Asia,International
+KAZ,Kazakhstan,Asia,International
+KEN,Kenya,Africa,International
+KHM,Cambodia,Asia,International
+KIR,Kiribati,Oceania,International
+KNA,Saint Kitts and Nevis,North America,International
+KOR,South Korea,Asia,International
+KWT,Kuwait,Middle East,International
+LAO,Laos,Asia,International
+LBN,Lebanon,Middle East,International
+LBY,Libya,Africa,International
+LCA,Saint Lucia,North America,International
+LIE,Liechtenstein,Europe,International
+LKA,Sri Lanka,Asia,International
+LTU,Lithuania,Europe,International
+LUX,Luxembourg,Europe,International
+LVA,Latvia,Europe,International
+MAC,Macau,Asia,International
+MAR,Morocco,Africa,International
+MCO,Monaco,Europe,International
+MDG,Madagascar,Africa,International
+MDV,Maldives,Asia,International
+MEX,Mexico,North America,International
+MKD,North Macedonia,Europe,International
+MLI,Mali,Africa,International
+MLT,Malta,Europe,International
+MMR,Myanmar,Asia,International
+MNE,Montenegro,Europe,International
+MOZ,Mozambique,Africa,International
+MRT,Mauritania,Africa,International
+MUS,Mauritius,Africa,International
+MWI,Malawi,Africa,International
+MYS,Malaysia,Asia,International
+MYT,Mayotte,Africa,International
+NAM,Namibia,Africa,International
+NCL,New Caledonia,Oceania,International
+NGA,Nigeria,Africa,International
+NIC,Nicaragua,North America,International
+NLD,Netherlands,Europe,International
+NOR,Norway,Europe,International
+NPL,Nepal,Asia,International
+NZL,New Zealand,Oceania,International
+OMN,Oman,Middle East,International
+PAK,Pakistan,Asia,International
+PAN,Panama,North America,International
+PER,Peru,South America,International
+PHL,Philippines,Asia,International
+PLW,Palau,Oceania,International
+POL,Poland,Europe,International
+PRI,Puerto Rico,North America,International
+PRT,Portugal,Europe,Domestic (Portugal)
+PRY,Paraguay,South America,International
+PYF,French Polynesia,Oceania,International
+QAT,Qatar,Middle East,International
+ROU,Romania,Europe,International
+RUS,Russia,Europe,International
+RWA,Rwanda,Africa,International
+SAU,Saudi Arabia,Middle East,International
+SDN,Sudan,Africa,International
+SEN,Senegal,Africa,International
+SGP,Singapore,Asia,International
+SLE,Sierra Leone,Africa,International
+SLV,El Salvador,North America,International
+SMR,San Marino,Europe,International
+SRB,Serbia,Europe,International
+STP,Sao Tome and Principe,Africa,International
+SUR,Suriname,South America,International
+SVK,Slovakia,Europe,International
+SVN,Slovenia,Europe,International
+SWE,Sweden,Europe,International
+SYC,Seychelles,Africa,International
+SYR,Syria,Middle East,International
+TGO,Togo,Africa,International
+THA,Thailand,Asia,International
+TJK,Tajikistan,Asia,International
+TMP,Timor-Leste,Asia,International
+TUN,Tunisia,Africa,International
+TUR,Turkey,Europe,International
+TWN,Taiwan,Asia,International
+TZA,Tanzania,Africa,International
+UGA,Uganda,Africa,International
+UKR,Ukraine,Europe,International
+UMI,US Minor Outlying Islands,Oceania,International
+UNK,Unknown,Unknown,Unknown
+URY,Uruguay,South America,International
+USA,United States,North America,International
+UZB,Uzbekistan,Asia,International
+VEN,Venezuela,South America,International
+VGB,British Virgin Islands,North America,International
+VNM,Vietnam,Asia,International
+ZAF,South Africa,Africa,International
+ZMB,Zambia,Africa,International
+ZWE,Zimbabwe,Africa,International

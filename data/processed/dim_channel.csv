@@ -1,0 +1,24 @@
+channel_key,market_segment,distribution_channel
+1,Aviation,Corporate
+2,Aviation,TA/TO
+3,Complementary,Corporate
+4,Complementary,Direct
+5,Complementary,TA/TO
+6,Corporate,Corporate
+7,Corporate,Direct
+8,Corporate,TA/TO
+9,Direct,Corporate
+10,Direct,Direct
+11,Direct,GDS
+12,Direct,TA/TO
+13,Groups,Corporate
+14,Groups,Direct
+15,Groups,TA/TO
+16,Offline TA/TO,Corporate
+17,Offline TA/TO,Direct
+18,Offline TA/TO,GDS
+19,Offline TA/TO,TA/TO
+20,Online TA,Corporate
+21,Online TA,Direct
+22,Online TA,GDS
+23,Online TA,TA/TO

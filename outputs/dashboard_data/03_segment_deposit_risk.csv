@@ -1,0 +1,77 @@
+hotel,market_segment,deposit_type,cancel_risk_tier,bookings,actual_canceled,avg_lead_time,avg_adr,estimated_revenue,revenue_loss
+City Hotel,Aviation,No Deposit,High Risk,4,4,9.0,110.0,1320.0,1320.0
+City Hotel,Aviation,No Deposit,Low Risk,205,32,4.1,101.88,73365.7,6816.0
+City Hotel,Aviation,No Deposit,Medium Risk,22,15,7.6,109.45,12760.66,8442.0
+City Hotel,Complementary,No Deposit,High Risk,1,0,311.0,9.0,18.0,0.0
+City Hotel,Complementary,No Deposit,Low Risk,27,0,42.0,46.84,2690.0,0.0
+City Hotel,Complementary,No Deposit,Medium Risk,6,3,34.3,22.64,229.99,194.99
+City Hotel,Corporate,No Deposit,High Risk,94,93,83.9,76.88,10462.5,10233.84
+City Hotel,Corporate,No Deposit,Low Risk,2278,156,15.1,83.19,361678.81,22970.28
+City Hotel,Corporate,No Deposit,Medium Risk,269,94,38.9,85.8,45051.31,22405.1
+City Hotel,Corporate,Non Refund,High Risk,292,292,73.0,90.1,61674.0,61674.0
+City Hotel,Corporate,Non Refund,Low Risk,16,1,88.9,101.81,4142.0,318.0
+City Hotel,Corporate,Non Refund,Medium Risk,1,1,192.0,106.0,318.0,318.0
+City Hotel,Corporate,Refundable,Low Risk,3,0,51.3,82.67,248.0,0.0
+City Hotel,Corporate,Refundable,Medium Risk,1,1,113.0,79.0,474.0,474.0
+City Hotel,Direct,No Deposit,High Risk,154,140,54.4,120.73,124718.67,118705.32
+City Hotel,Direct,No Deposit,Low Risk,5319,636,50.1,122.05,1792088.04,217606.32
+City Hotel,Direct,No Deposit,Medium Risk,485,253,72.7,119.42,200226.03,124701.2
+City Hotel,Direct,Non Refund,High Risk,16,16,109.6,97.85,3465.6,3465.6
+City Hotel,Direct,Non Refund,Low Risk,2,0,1.0,117.0,234.0,0.0
+City Hotel,Direct,Refundable,Medium Risk,1,1,61.0,139.5,279.0,279.0
+City Hotel,Groups,No Deposit,High Risk,1053,1036,260.1,69.11,210929.5,204987.49
+City Hotel,Groups,No Deposit,Low Risk,3726,115,123.0,88.22,893660.42,25445.64
+City Hotel,Groups,No Deposit,Medium Risk,1390,802,94.2,79.69,251568.48,145713.21
+City Hotel,Groups,Non Refund,High Risk,7656,7656,241.6,88.06,1765056.21,1765056.21
+City Hotel,Groups,Non Refund,Low Risk,4,0,71.0,76.91,532.65,0.0
+City Hotel,Groups,Refundable,Low Risk,1,0,62.0,72.25,216.75,0.0
+City Hotel,Offline TA/TO,No Deposit,High Risk,909,818,193.8,86.45,234801.1,205652.03
+City Hotel,Offline TA/TO,No Deposit,Low Risk,8671,363,121.5,91.95,2379647.3,90882.01
+City Hotel,Offline TA/TO,No Deposit,Medium Risk,2072,1111,103.4,91.87,530388.64,295244.56
+City Hotel,Offline TA/TO,Non Refund,High Risk,4853,4853,187.8,100.09,1323982.05,1323982.05
+City Hotel,Offline TA/TO,Non Refund,Low Risk,1,0,198.0,72.25,361.25,0.0
+City Hotel,Offline TA/TO,Refundable,Low Risk,2,0,14.5,74.0,359.0,0.0
+City Hotel,Online TA,No Deposit,High Risk,8072,6259,116.4,128.84,3840460.46,3015249.77
+City Hotel,Online TA,No Deposit,Low Risk,21300,3592,61.7,118.96,7598687.91,1372613.53
+City Hotel,Online TA,No Deposit,Medium Risk,9143,4589,103.6,112.45,3521340.03,1818375.03
+City Hotel,Online TA,Non Refund,High Risk,25,24,127.4,114.17,6754.78,6058.98
+City Hotel,Online TA,Non Refund,Low Risk,1,0,186.0,83.83,335.32,0.0
+City Hotel,Online TA,Refundable,High Risk,8,8,221.6,128.28,7893.8,7893.8
+City Hotel,Online TA,Refundable,Low Risk,1,1,1.0,130.0,260.0,260.0
+City Hotel,Online TA,Refundable,Medium Risk,3,3,24.7,152.2,1714.32,1714.32
+Resort Hotel,Complementary,No Deposit,Low Risk,27,2,22.5,26.52,2090.53,75.0
+Resort Hotel,Complementary,No Deposit,Medium Risk,2,0,59.5,9.6,54.0,0.0
+Resort Hotel,Corporate,No Deposit,High Risk,127,118,46.4,71.63,49387.45,47240.45
+Resort Hotel,Corporate,No Deposit,Low Risk,1952,131,14.7,50.22,203996.88,9519.24
+Resort Hotel,Corporate,No Deposit,Medium Risk,153,82,35.6,66.57,32240.31,19160.16
+Resort Hotel,Corporate,Non Refund,High Risk,18,18,8.2,60.28,2070.0,2070.0
+Resort Hotel,Corporate,Non Refund,Low Risk,7,0,8.7,95.57,2532.0,0.0
+Resort Hotel,Direct,No Deposit,High Risk,254,172,112.0,142.65,198340.01,129286.72
+Resort Hotel,Direct,No Deposit,Low Risk,5507,418,41.1,109.47,2328433.61,206521.06
+Resort Hotel,Direct,No Deposit,Medium Risk,615,265,87.1,142.57,441522.26,191781.1
+Resort Hotel,Direct,Non Refund,High Risk,1,0,10.0,38.0,38.0,0.0
+Resort Hotel,Direct,Refundable,Low Risk,4,0,3.5,70.0,280.0,0.0
+Resort Hotel,Direct,Refundable,Medium Risk,1,1,25.0,115.5,1039.5,1039.5
+Resort Hotel,Groups,No Deposit,High Risk,815,758,184.5,63.0,240750.63,219432.42
+Resort Hotel,Groups,No Deposit,Low Risk,2945,47,164.7,69.86,809853.46,9840.23
+Resort Hotel,Groups,No Deposit,Medium Risk,326,192,78.2,66.98,68946.63,37436.92
+Resort Hotel,Groups,Non Refund,High Risk,1449,1449,187.7,66.47,389530.36,389530.36
+Resort Hotel,Groups,Non Refund,Low Risk,46,0,143.8,66.74,6648.45,0.0
+Resort Hotel,Groups,Non Refund,Medium Risk,17,5,69.2,56.68,1497.5,502.5
+Resort Hotel,Groups,Refundable,High Risk,5,5,214.8,45.0,1047.0,1047.0
+Resort Hotel,Groups,Refundable,Low Risk,110,0,161.8,68.22,26299.46,0.0
+Resort Hotel,Groups,Refundable,Medium Risk,14,8,169.0,56.0,3136.0,1552.0
+Resort Hotel,Offline TA/TO,No Deposit,High Risk,802,626,157.7,82.77,452600.64,337117.68
+Resort Hotel,Offline TA/TO,No Deposit,Low Risk,5920,94,114.4,73.06,2869258.27,30451.43
+Resort Hotel,Offline TA/TO,No Deposit,Medium Risk,501,254,107.0,99.09,313405.47,162850.42
+Resort Hotel,Offline TA/TO,Non Refund,High Risk,150,149,224.0,60.67,39753.03,39349.83
+Resort Hotel,Offline TA/TO,Non Refund,Low Risk,1,0,195.0,66.3,265.2,0.0
+Resort Hotel,Offline TA/TO,Refundable,High Risk,2,2,262.5,78.23,1428.14,1428.14
+Resort Hotel,Online TA,No Deposit,High Risk,4088,3406,136.1,135.37,3042930.31,2521038.0
+Resort Hotel,Online TA,No Deposit,Low Risk,10009,1006,53.0,101.8,3757888.06,397660.77
+Resort Hotel,Online TA,No Deposit,Medium Risk,3402,1795,111.6,127.92,2144817.8,1075324.5
+Resort Hotel,Online TA,Non Refund,High Risk,28,28,63.5,78.79,6211.0,6211.0
+Resort Hotel,Online TA,Non Refund,Low Risk,2,1,131.5,162.55,645.5,400.5
+Resort Hotel,Online TA,Refundable,High Risk,3,3,67.3,148.9,2398.41,2398.41
+Resort Hotel,Online TA,Refundable,Low Risk,1,1,183.0,76.0,304.0,304.0
+Resort Hotel,Online TA,Refundable,Medium Risk,2,2,95.0,229.5,1608.0,1608.0

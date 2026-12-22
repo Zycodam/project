@@ -1,0 +1,68 @@
+{
+  "best_model": "Gradient Boosting (GBDT)",
+  "best_model_roc_auc": 0.9299,
+  "total_clean_bookings": 117393,
+  "total_estimated_revenue_eur": 42707642.15,
+  "total_realized_revenue_eur": 25986412.53,
+  "total_revenue_loss_eur": 16721229.62,
+  "total_revenue_at_risk_high_tier_eur": 12018021.65,
+  "risk_tier_distribution": {
+    "High Risk": {
+      "bookings": 30879,
+      "actual_cancel_rate_pct": 90.46,
+      "estimated_revenue_eur": 12018021.65
+    },
+    "Low Risk": {
+      "bookings": 68088,
+      "actual_cancel_rate_pct": 9.69,
+      "estimated_revenue_eur": 23117002.57
+    },
+    "Medium Risk": {
+      "bookings": 18426,
+      "actual_cancel_rate_pct": 51.43,
+      "estimated_revenue_eur": 7572617.93
+    }
+  },
+  "kpis": [
+    {
+      "no": 1,
+      "kpi": "Average Daily Rate (ADR) Terealisasi",
+      "actual": 102.38,
+      "unit": "EUR",
+      "target": ">= 100.00 EUR",
+      "status": "TERCAPAI"
+    },
+    {
+      "no": 2,
+      "kpi": "Tingkat Pembatalan Reservasi (Cancellation Rate)",
+      "actual": 37.49,
+      "unit": "%",
+      "target": "<= 25.00%",
+      "status": "TIDAK TERCAPAI"
+    },
+    {
+      "no": 3,
+      "kpi": "Persentase Pendapatan Hilang (Revenue Loss Rate)",
+      "actual": 39.15,
+      "unit": "%",
+      "target": "<= 20.00%",
+      "status": "TIDAK TERCAPAI"
+    },
+    {
+      "no": 4,
+      "kpi": "Rata-rata Lama Menginap (ALOS Check-Out)",
+      "actual": 3.43,
+      "unit": "Malam",
+      "target": ">= 3.00 Malam",
+      "status": "TERCAPAI"
+    },
+    {
+      "no": 5,
+      "kpi": "Proporsi Reservasi Berisiko Tinggi Batal (Data Mining)",
+      "actual": 26.3,
+      "unit": "%",
+      "target": "<= 25.00%",
+      "status": "TIDAK TERCAPAI"
+    }
+  ]
+}
